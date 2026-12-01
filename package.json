@@ -1,0 +1,11 @@
+{
+  "name": "inventory-dip-race",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node main.ts",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": { "node": ">=22.18" },
+  "license": "MIT"
+}

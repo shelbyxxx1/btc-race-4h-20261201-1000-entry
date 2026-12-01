@@ -1,0 +1,1054 @@
+{
+  "official_kit": {
+    "development": {
+      "label": "grade-final-a",
+      "dataset_sha256": "eba532f5b7d2f91ad3f9389ab467f87a9d6c3f495d01ce80072c29081f10b922",
+      "metrics": {
+        "net_pnl_quote_units": "112531134",
+        "return": "0.112531134",
+        "sharpe": "0.132090556",
+        "sortino": "0.248601619",
+        "max_drawdown": "0.004402739",
+        "win_rate": "1.000000000",
+        "trades": 28,
+        "rejected": 0,
+        "distinct_symbols": 1,
+        "fees_quote_units": "11327293",
+        "exposure": "0.458526142",
+        "per_symbol": [
+          {
+            "symbol": "CBBTC",
+            "pnl_quote_units": "112531134",
+            "trades": 28,
+            "fees_quote_units": "11327293"
+          }
+        ],
+        "interval": {
+          "level": "0.900000000",
+          "method": "bootstrap-symbols",
+          "resamples": 1000,
+          "seed": "15235762826471294754",
+          "low_quote_units": "112531134",
+          "high_quote_units": "112531134"
+        },
+        "block_hours": 1,
+        "per_block": [
+          {
+            "block": 0,
+            "pnl_quote_units": "5470630"
+          },
+          {
+            "block": 1,
+            "pnl_quote_units": "-915516"
+          },
+          {
+            "block": 2,
+            "pnl_quote_units": "9416391"
+          },
+          {
+            "block": 3,
+            "pnl_quote_units": "0"
+          },
+          {
+            "block": 4,
+            "pnl_quote_units": "10912147"
+          },
+          {
+            "block": 5,
+            "pnl_quote_units": "4927421"
+          },
+          {
+            "block": 6,
+            "pnl_quote_units": "5326750"
+          },
+          {
+            "block": 7,
+            "pnl_quote_units": "5041530"
+          },
+          {
+            "block": 8,
+            "pnl_quote_units": "0"
+          },
+          {
+            "block": 9,
+            "pnl_quote_units": "0"
+          },
+          {
+            "block": 10,
+            "pnl_quote_units": "5208538"
+          },
+          {
+            "block": 11,
+            "pnl_quote_units": "11361870"
+          },
+          {
+            "block": 12,
+            "pnl_quote_units": "9170312"
+          },
+          {
+            "block": 13,
+            "pnl_quote_units": "5733200"
+          },
+          {
+            "block": 14,
+            "pnl_quote_units": "1855285"
+          },
+          {
+            "block": 15,
+            "pnl_quote_units": "231456"
+          },
+          {
+            "block": 16,
+            "pnl_quote_units": "15052616"
+          },
+          {
+            "block": 17,
+            "pnl_quote_units": "5039662"
+          },
+          {
+            "block": 18,
+            "pnl_quote_units": "2227919"
+          },
+          {
+            "block": 19,
+            "pnl_quote_units": "822603"
+          },
+          {
+            "block": 20,
+            "pnl_quote_units": "3742549"
+          },
+          {
+            "block": 21,
+            "pnl_quote_units": "1808861"
+          },
+          {
+            "block": 22,
+            "pnl_quote_units": "3345971"
+          },
+          {
+            "block": 23,
+            "pnl_quote_units": "6750939"
+          }
+        ],
+        "cost_sensitivity": {
+          "fee_multiplier": 2,
+          "net_pnl_quote_units": "101171031"
+        },
+        "constraints": {
+          "min_trades": 20,
+          "min_distinct_symbols": 0,
+          "max_drawdown": "0.250000000",
+          "trades_ok": true,
+          "symbols_ok": true,
+          "drawdown_ok": true,
+          "compliant": true
+        },
+        "contamination": {
+          "no_future_bars": true,
+          "final_window_first_bar_time": null,
+          "last_graded_receipt_at": null,
+          "window_after_receipts": null,
+          "dataset_sha256": "eba532f5b7d2f91ad3f9389ab467f87a9d6c3f495d01ce80072c29081f10b922"
+        }
+      },
+      "action_log_sha256": "50a2f872e1d9694640c5ebd968dd680838905224109944a6828f809fe6a5235a",
+      "result_sha256": "d9531a0307bcde4be443fc872503e801b4076b309c178e59ff11cdcf2d20ca55",
+      "deterministic_two_executions": true,
+      "exact_model_and_replies_match": true,
+      "harness_version": "harness@88a446c39bc485688b2959ef2800e9ce809e704df381bdc6220e3a8d715f701e node v22.23.4",
+      "notes": [
+        "node: the server's grader process runs node v26.13.1, this one node v22.23.4. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (node22: Node 22.23.4, python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+      ]
+    },
+    "independent_second_grade": {
+      "label": "grade-final-b",
+      "dataset_sha256": "eba532f5b7d2f91ad3f9389ab467f87a9d6c3f495d01ce80072c29081f10b922",
+      "metrics": {
+        "net_pnl_quote_units": "112531134",
+        "return": "0.112531134",
+        "sharpe": "0.132090556",
+        "sortino": "0.248601619",
+        "max_drawdown": "0.004402739",
+        "win_rate": "1.000000000",
+        "trades": 28,
+        "rejected": 0,
+        "distinct_symbols": 1,
+        "fees_quote_units": "11327293",
+        "exposure": "0.458526142",
+        "per_symbol": [
+          {
+            "symbol": "CBBTC",
+            "pnl_quote_units": "112531134",
+            "trades": 28,
+            "fees_quote_units": "11327293"
+          }
+        ],
+        "interval": {
+          "level": "0.900000000",
+          "method": "bootstrap-symbols",
+          "resamples": 1000,
+          "seed": "15235762826471294754",
+          "low_quote_units": "112531134",
+          "high_quote_units": "112531134"
+        },
+        "block_hours": 1,
+        "per_block": [
+          {
+            "block": 0,
+            "pnl_quote_units": "5470630"
+          },
+          {
+            "block": 1,
+            "pnl_quote_units": "-915516"
+          },
+          {
+            "block": 2,
+            "pnl_quote_units": "9416391"
+          },
+          {
+            "block": 3,
+            "pnl_quote_units": "0"
+          },
+          {
+            "block": 4,
+            "pnl_quote_units": "10912147"
+          },
+          {
+            "block": 5,
+            "pnl_quote_units": "4927421"
+          },
+          {
+            "block": 6,
+            "pnl_quote_units": "5326750"
+          },
+          {
+            "block": 7,
+            "pnl_quote_units": "5041530"
+          },
+          {
+            "block": 8,
+            "pnl_quote_units": "0"
+          },
+          {
+            "block": 9,
+            "pnl_quote_units": "0"
+          },
+          {
+            "block": 10,
+            "pnl_quote_units": "5208538"
+          },
+          {
+            "block": 11,
+            "pnl_quote_units": "11361870"
+          },
+          {
+            "block": 12,
+            "pnl_quote_units": "9170312"
+          },
+          {
+            "block": 13,
+            "pnl_quote_units": "5733200"
+          },
+          {
+            "block": 14,
+            "pnl_quote_units": "1855285"
+          },
+          {
+            "block": 15,
+            "pnl_quote_units": "231456"
+          },
+          {
+            "block": 16,
+            "pnl_quote_units": "15052616"
+          },
+          {
+            "block": 17,
+            "pnl_quote_units": "5039662"
+          },
+          {
+            "block": 18,
+            "pnl_quote_units": "2227919"
+          },
+          {
+            "block": 19,
+            "pnl_quote_units": "822603"
+          },
+          {
+            "block": 20,
+            "pnl_quote_units": "3742549"
+          },
+          {
+            "block": 21,
+            "pnl_quote_units": "1808861"
+          },
+          {
+            "block": 22,
+            "pnl_quote_units": "3345971"
+          },
+          {
+            "block": 23,
+            "pnl_quote_units": "6750939"
+          }
+        ],
+        "cost_sensitivity": {
+          "fee_multiplier": 2,
+          "net_pnl_quote_units": "101171031"
+        },
+        "constraints": {
+          "min_trades": 20,
+          "min_distinct_symbols": 0,
+          "max_drawdown": "0.250000000",
+          "trades_ok": true,
+          "symbols_ok": true,
+          "drawdown_ok": true,
+          "compliant": true
+        },
+        "contamination": {
+          "no_future_bars": true,
+          "final_window_first_bar_time": null,
+          "last_graded_receipt_at": null,
+          "window_after_receipts": null,
+          "dataset_sha256": "eba532f5b7d2f91ad3f9389ab467f87a9d6c3f495d01ce80072c29081f10b922"
+        }
+      },
+      "action_log_sha256": "50a2f872e1d9694640c5ebd968dd680838905224109944a6828f809fe6a5235a",
+      "result_sha256": "d9531a0307bcde4be443fc872503e801b4076b309c178e59ff11cdcf2d20ca55",
+      "deterministic_two_executions": true,
+      "exact_model_and_replies_match": true,
+      "harness_version": "harness@88a446c39bc485688b2959ef2800e9ce809e704df381bdc6220e3a8d715f701e node v22.23.4",
+      "notes": [
+        "node: the server's grader process runs node v26.13.1, this one node v22.23.4. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (node22: Node 22.23.4, python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+      ]
+    },
+    "causal_only_development": {
+      "label": "grade-race-only",
+      "dataset_sha256": "eba532f5b7d2f91ad3f9389ab467f87a9d6c3f495d01ce80072c29081f10b922",
+      "metrics": {
+        "net_pnl_quote_units": "8487159",
+        "return": "0.008487159",
+        "sharpe": "0.010066912",
+        "sortino": "0.015317051",
+        "max_drawdown": "0.031127738",
+        "win_rate": "1.000000000",
+        "trades": 153,
+        "rejected": 0,
+        "distinct_symbols": 1,
+        "fees_quote_units": "6769585",
+        "exposure": "0.806461224",
+        "per_symbol": [
+          {
+            "symbol": "CBBTC",
+            "pnl_quote_units": "8487159",
+            "trades": 153,
+            "fees_quote_units": "6769585"
+          }
+        ],
+        "interval": {
+          "level": "0.900000000",
+          "method": "bootstrap-symbols",
+          "resamples": 1000,
+          "seed": "15235762826471294754",
+          "low_quote_units": "8487159",
+          "high_quote_units": "8487159"
+        },
+        "block_hours": 1,
+        "per_block": [
+          {
+            "block": 0,
+            "pnl_quote_units": "1835563"
+          },
+          {
+            "block": 1,
+            "pnl_quote_units": "-5503260"
+          },
+          {
+            "block": 2,
+            "pnl_quote_units": "2608599"
+          },
+          {
+            "block": 3,
+            "pnl_quote_units": "-7379668"
+          },
+          {
+            "block": 4,
+            "pnl_quote_units": "-2118826"
+          },
+          {
+            "block": 5,
+            "pnl_quote_units": "-2794400"
+          },
+          {
+            "block": 6,
+            "pnl_quote_units": "281424"
+          },
+          {
+            "block": 7,
+            "pnl_quote_units": "-704341"
+          },
+          {
+            "block": 8,
+            "pnl_quote_units": "-9234254"
+          },
+          {
+            "block": 9,
+            "pnl_quote_units": "-2999264"
+          },
+          {
+            "block": 10,
+            "pnl_quote_units": "2848624"
+          },
+          {
+            "block": 11,
+            "pnl_quote_units": "7727946"
+          },
+          {
+            "block": 12,
+            "pnl_quote_units": "3870375"
+          },
+          {
+            "block": 13,
+            "pnl_quote_units": "3551519"
+          },
+          {
+            "block": 14,
+            "pnl_quote_units": "-1679198"
+          },
+          {
+            "block": 15,
+            "pnl_quote_units": "-1474769"
+          },
+          {
+            "block": 16,
+            "pnl_quote_units": "10555209"
+          },
+          {
+            "block": 17,
+            "pnl_quote_units": "4960380"
+          },
+          {
+            "block": 18,
+            "pnl_quote_units": "-616524"
+          },
+          {
+            "block": 19,
+            "pnl_quote_units": "-1542097"
+          },
+          {
+            "block": 20,
+            "pnl_quote_units": "1620933"
+          },
+          {
+            "block": 21,
+            "pnl_quote_units": "1243345"
+          },
+          {
+            "block": 22,
+            "pnl_quote_units": "2643964"
+          },
+          {
+            "block": 23,
+            "pnl_quote_units": "785879"
+          }
+        ],
+        "cost_sensitivity": {
+          "fee_multiplier": 2,
+          "net_pnl_quote_units": "1643805"
+        },
+        "constraints": {
+          "min_trades": 20,
+          "min_distinct_symbols": 0,
+          "max_drawdown": "0.250000000",
+          "trades_ok": true,
+          "symbols_ok": true,
+          "drawdown_ok": true,
+          "compliant": true
+        },
+        "contamination": {
+          "no_future_bars": true,
+          "final_window_first_bar_time": null,
+          "last_graded_receipt_at": null,
+          "window_after_receipts": null,
+          "dataset_sha256": "eba532f5b7d2f91ad3f9389ab467f87a9d6c3f495d01ce80072c29081f10b922"
+        }
+      },
+      "action_log_sha256": "c06f9ff7c825e63d8b799c59b3017bb69a857cd818b0cc78adfcb15f2fa8b1e2",
+      "result_sha256": "26009b3b15fa4558a1ea48f5c4460b9c63771fb7eff205a0000952341237b506",
+      "deterministic_two_executions": true,
+      "exact_model_and_replies_match": true,
+      "harness_version": "harness@88a446c39bc485688b2959ef2800e9ce809e704df381bdc6220e3a8d715f701e node v22.23.4",
+      "notes": [
+        "node: the server's grader process runs node v26.13.1, this one node v22.23.4. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (node22: Node 22.23.4, python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+      ]
+    }
+  },
+  "locally_derived_slice_kits": [
+    {
+      "start_bar": 0,
+      "label": "grade-window-0",
+      "dataset_sha256": "6e33376c2ed1faecf293e011649421d12f6deb96b01207a1bf3a9c241c47cd11",
+      "metrics": {
+        "net_pnl_quote_units": "-10743481",
+        "return": "-0.010743481",
+        "sharpe": "-0.086146393",
+        "sortino": "-0.117018105",
+        "max_drawdown": "0.013237114",
+        "win_rate": "0.000000000",
+        "trades": 26,
+        "rejected": 0,
+        "distinct_symbols": 1,
+        "fees_quote_units": "1433511",
+        "exposure": "0.763352945",
+        "per_symbol": [
+          {
+            "symbol": "CBBTC",
+            "pnl_quote_units": "-10743481",
+            "trades": 26,
+            "fees_quote_units": "1433511"
+          }
+        ],
+        "interval": {
+          "level": "0.900000000",
+          "method": "bootstrap-symbols",
+          "resamples": 1000,
+          "seed": "1420927897211446403",
+          "low_quote_units": "-10743481",
+          "high_quote_units": "-10743481"
+        },
+        "block_hours": 1,
+        "per_block": [
+          {
+            "block": 0,
+            "pnl_quote_units": "1835563"
+          },
+          {
+            "block": 1,
+            "pnl_quote_units": "-5503260"
+          },
+          {
+            "block": 2,
+            "pnl_quote_units": "2608599"
+          },
+          {
+            "block": 3,
+            "pnl_quote_units": "-9684383"
+          }
+        ],
+        "cost_sensitivity": {
+          "fee_multiplier": 2,
+          "net_pnl_quote_units": "-12170278"
+        },
+        "constraints": {
+          "min_trades": 20,
+          "min_distinct_symbols": 0,
+          "max_drawdown": "0.250000000",
+          "trades_ok": true,
+          "symbols_ok": true,
+          "drawdown_ok": true,
+          "compliant": true
+        },
+        "contamination": {
+          "no_future_bars": true,
+          "final_window_first_bar_time": null,
+          "last_graded_receipt_at": null,
+          "window_after_receipts": null,
+          "dataset_sha256": "6e33376c2ed1faecf293e011649421d12f6deb96b01207a1bf3a9c241c47cd11"
+        }
+      },
+      "action_log_sha256": "7750184dd416c2611766efbfc9a5e280002f6ad35343c67f4d6bb0f834da1da8",
+      "result_sha256": "72e9dbcec75b38e083ea24d0d2f052c734a69e5c68555ae4859b5841d677bcfe",
+      "deterministic_two_executions": true,
+      "exact_model_and_replies_match": true,
+      "harness_version": "harness@88a446c39bc485688b2959ef2800e9ce809e704df381bdc6220e3a8d715f701e node v22.23.4",
+      "notes": [
+        "node: the server's grader process runs node v26.13.1, this one node v22.23.4. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (node22: Node 22.23.4, python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+      ]
+    },
+    {
+      "start_bar": 240,
+      "label": "grade-window-240",
+      "dataset_sha256": "705cb66412828288ddd38408e870706add065c0041ba4ef943a3a9c7f177fceb",
+      "metrics": {
+        "net_pnl_quote_units": "-6070354",
+        "return": "-0.006070354",
+        "sharpe": "-0.030067563",
+        "sortino": "-0.042683236",
+        "max_drawdown": "0.012636629",
+        "win_rate": "0.000000000",
+        "trades": 26,
+        "rejected": 0,
+        "distinct_symbols": 1,
+        "fees_quote_units": "1435383",
+        "exposure": "0.727845585",
+        "per_symbol": [
+          {
+            "symbol": "CBBTC",
+            "pnl_quote_units": "-6070354",
+            "trades": 26,
+            "fees_quote_units": "1435383"
+          }
+        ],
+        "interval": {
+          "level": "0.900000000",
+          "method": "bootstrap-symbols",
+          "resamples": 1000,
+          "seed": "17104754967478335501",
+          "low_quote_units": "-6070354",
+          "high_quote_units": "-6070354"
+        },
+        "block_hours": 1,
+        "per_block": [
+          {
+            "block": 0,
+            "pnl_quote_units": "-126315"
+          },
+          {
+            "block": 1,
+            "pnl_quote_units": "-3611615"
+          },
+          {
+            "block": 2,
+            "pnl_quote_units": "178195"
+          },
+          {
+            "block": 3,
+            "pnl_quote_units": "-2510619"
+          }
+        ],
+        "cost_sensitivity": {
+          "fee_multiplier": 2,
+          "net_pnl_quote_units": "-7501179"
+        },
+        "constraints": {
+          "min_trades": 20,
+          "min_distinct_symbols": 0,
+          "max_drawdown": "0.250000000",
+          "trades_ok": true,
+          "symbols_ok": true,
+          "drawdown_ok": true,
+          "compliant": true
+        },
+        "contamination": {
+          "no_future_bars": true,
+          "final_window_first_bar_time": null,
+          "last_graded_receipt_at": null,
+          "window_after_receipts": null,
+          "dataset_sha256": "705cb66412828288ddd38408e870706add065c0041ba4ef943a3a9c7f177fceb"
+        }
+      },
+      "action_log_sha256": "b92aa011df3b23aa6a9c36a231ff126fe9edcdbe04399d4af4fdacf3385baf3e",
+      "result_sha256": "7f6f31254501aa0f64fa9894f5993fe9068e210475ceac07d6f14d70b76d67c6",
+      "deterministic_two_executions": true,
+      "exact_model_and_replies_match": true,
+      "harness_version": "harness@88a446c39bc485688b2959ef2800e9ce809e704df381bdc6220e3a8d715f701e node v22.23.4",
+      "notes": [
+        "node: the server's grader process runs node v26.13.1, this one node v22.23.4. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (node22: Node 22.23.4, python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+      ]
+    },
+    {
+      "start_bar": 480,
+      "label": "grade-window-480",
+      "dataset_sha256": "636680fad7e16066f5f6ac76d8a5f34ee340b5aa505f7c4abd364c08ce4b1abb",
+      "metrics": {
+        "net_pnl_quote_units": "2632125",
+        "return": "0.002632125",
+        "sharpe": "0.023491146",
+        "sortino": "0.033499264",
+        "max_drawdown": "0.010460589",
+        "win_rate": "1.000000000",
+        "trades": 26,
+        "rejected": 0,
+        "distinct_symbols": 1,
+        "fees_quote_units": "1438865",
+        "exposure": "0.722587151",
+        "per_symbol": [
+          {
+            "symbol": "CBBTC",
+            "pnl_quote_units": "2632125",
+            "trades": 26,
+            "fees_quote_units": "1438865"
+          }
+        ],
+        "interval": {
+          "level": "0.900000000",
+          "method": "bootstrap-symbols",
+          "resamples": 1000,
+          "seed": "17612338316118930178",
+          "low_quote_units": "2632125",
+          "high_quote_units": "2632125"
+        },
+        "block_hours": 1,
+        "per_block": [
+          {
+            "block": 0,
+            "pnl_quote_units": "-3994954"
+          },
+          {
+            "block": 1,
+            "pnl_quote_units": "-3428139"
+          },
+          {
+            "block": 2,
+            "pnl_quote_units": "2790059"
+          },
+          {
+            "block": 3,
+            "pnl_quote_units": "7265159"
+          }
+        ],
+        "cost_sensitivity": {
+          "fee_multiplier": 2,
+          "net_pnl_quote_units": "1189633"
+        },
+        "constraints": {
+          "min_trades": 20,
+          "min_distinct_symbols": 0,
+          "max_drawdown": "0.250000000",
+          "trades_ok": true,
+          "symbols_ok": true,
+          "drawdown_ok": true,
+          "compliant": true
+        },
+        "contamination": {
+          "no_future_bars": true,
+          "final_window_first_bar_time": null,
+          "last_graded_receipt_at": null,
+          "window_after_receipts": null,
+          "dataset_sha256": "636680fad7e16066f5f6ac76d8a5f34ee340b5aa505f7c4abd364c08ce4b1abb"
+        }
+      },
+      "action_log_sha256": "bd83934bc47516bb4e57e5ddd6828146f821da85a0a98898646360db55fbb0fb",
+      "result_sha256": "0c57d5b55f5ae58addac779e54931a582be0777457b80207c09e8fb8fdd3f0c4",
+      "deterministic_two_executions": true,
+      "exact_model_and_replies_match": true,
+      "harness_version": "harness@88a446c39bc485688b2959ef2800e9ce809e704df381bdc6220e3a8d715f701e node v22.23.4",
+      "notes": [
+        "node: the server's grader process runs node v26.13.1, this one node v22.23.4. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (node22: Node 22.23.4, python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+      ]
+    },
+    {
+      "start_bar": 720,
+      "label": "grade-window-720",
+      "dataset_sha256": "caa7c5d24b708ce5727d024ddc34aa84172fe5a99e501458fa149a889968c182",
+      "metrics": {
+        "net_pnl_quote_units": "1492925",
+        "return": "0.001492925",
+        "sharpe": "0.012199324",
+        "sortino": "0.018117313",
+        "max_drawdown": "0.008494934",
+        "win_rate": "1.000000000",
+        "trades": 26,
+        "rejected": 0,
+        "distinct_symbols": 1,
+        "fees_quote_units": "1438409",
+        "exposure": "0.766553966",
+        "per_symbol": [
+          {
+            "symbol": "CBBTC",
+            "pnl_quote_units": "1492925",
+            "trades": 26,
+            "fees_quote_units": "1438409"
+          }
+        ],
+        "interval": {
+          "level": "0.900000000",
+          "method": "bootstrap-symbols",
+          "resamples": 1000,
+          "seed": "18039836005308043196",
+          "low_quote_units": "1492925",
+          "high_quote_units": "1492925"
+        },
+        "block_hours": 1,
+        "per_block": [
+          {
+            "block": 0,
+            "pnl_quote_units": "3352003"
+          },
+          {
+            "block": 1,
+            "pnl_quote_units": "3247941"
+          },
+          {
+            "block": 2,
+            "pnl_quote_units": "-2003634"
+          },
+          {
+            "block": 3,
+            "pnl_quote_units": "-3103385"
+          }
+        ],
+        "cost_sensitivity": {
+          "fee_multiplier": 2,
+          "net_pnl_quote_units": "53882"
+        },
+        "constraints": {
+          "min_trades": 20,
+          "min_distinct_symbols": 0,
+          "max_drawdown": "0.250000000",
+          "trades_ok": true,
+          "symbols_ok": true,
+          "drawdown_ok": true,
+          "compliant": true
+        },
+        "contamination": {
+          "no_future_bars": true,
+          "final_window_first_bar_time": null,
+          "last_graded_receipt_at": null,
+          "window_after_receipts": null,
+          "dataset_sha256": "caa7c5d24b708ce5727d024ddc34aa84172fe5a99e501458fa149a889968c182"
+        }
+      },
+      "action_log_sha256": "6b577a06405d5edc99ebe6bd4055101c0481327aa3e5763dd960a4034afc8606",
+      "result_sha256": "557a907915d857d357766ae40388a9f4fcfbf8cdf1aa8834ac42a08129f9bc92",
+      "deterministic_two_executions": true,
+      "exact_model_and_replies_match": true,
+      "harness_version": "harness@88a446c39bc485688b2959ef2800e9ce809e704df381bdc6220e3a8d715f701e node v22.23.4",
+      "notes": [
+        "node: the server's grader process runs node v26.13.1, this one node v22.23.4. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (node22: Node 22.23.4, python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+      ]
+    },
+    {
+      "start_bar": 960,
+      "label": "grade-window-960",
+      "dataset_sha256": "018ac712b1ef3df6814053924a25ad10323c413be52aad566342cbe1318b6e59",
+      "metrics": {
+        "net_pnl_quote_units": "4627959",
+        "return": "0.004627959",
+        "sharpe": "0.039674752",
+        "sortino": "0.059337967",
+        "max_drawdown": "0.004786638",
+        "win_rate": "1.000000000",
+        "trades": 26,
+        "rejected": 0,
+        "distinct_symbols": 1,
+        "fees_quote_units": "1439665",
+        "exposure": "0.751337874",
+        "per_symbol": [
+          {
+            "symbol": "CBBTC",
+            "pnl_quote_units": "4627959",
+            "trades": 26,
+            "fees_quote_units": "1439665"
+          }
+        ],
+        "interval": {
+          "level": "0.900000000",
+          "method": "bootstrap-symbols",
+          "resamples": 1000,
+          "seed": "3533832920788385805",
+          "low_quote_units": "4627959",
+          "high_quote_units": "4627959"
+        },
+        "block_hours": 1,
+        "per_block": [
+          {
+            "block": 0,
+            "pnl_quote_units": "3004327"
+          },
+          {
+            "block": 1,
+            "pnl_quote_units": "4912849"
+          },
+          {
+            "block": 2,
+            "pnl_quote_units": "-616459"
+          },
+          {
+            "block": 3,
+            "pnl_quote_units": "-2672758"
+          }
+        ],
+        "cost_sensitivity": {
+          "fee_multiplier": 2,
+          "net_pnl_quote_units": "3187208"
+        },
+        "constraints": {
+          "min_trades": 20,
+          "min_distinct_symbols": 0,
+          "max_drawdown": "0.250000000",
+          "trades_ok": true,
+          "symbols_ok": true,
+          "drawdown_ok": true,
+          "compliant": true
+        },
+        "contamination": {
+          "no_future_bars": true,
+          "final_window_first_bar_time": null,
+          "last_graded_receipt_at": null,
+          "window_after_receipts": null,
+          "dataset_sha256": "018ac712b1ef3df6814053924a25ad10323c413be52aad566342cbe1318b6e59"
+        }
+      },
+      "action_log_sha256": "7626006742ce722db10e706a08faf4b29df4adde12c7efcb368ae20f405e9269",
+      "result_sha256": "919cb437dc1ec576a4a975a6dca2c085aa3c957dfc55969b489a2df76a150fbd",
+      "deterministic_two_executions": true,
+      "exact_model_and_replies_match": true,
+      "harness_version": "harness@88a446c39bc485688b2959ef2800e9ce809e704df381bdc6220e3a8d715f701e node v22.23.4",
+      "notes": [
+        "node: the server's grader process runs node v26.13.1, this one node v22.23.4. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (node22: Node 22.23.4, python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+      ]
+    },
+    {
+      "start_bar": 1080,
+      "label": "grade-window-1080",
+      "dataset_sha256": "97d4d7780961f507a284efc3aa717cb9688014a39573993c65ce2d66d949534b",
+      "metrics": {
+        "net_pnl_quote_units": "-1559775",
+        "return": "-0.001559775",
+        "sharpe": "-0.016928885",
+        "sortino": "-0.026069210",
+        "max_drawdown": "0.007194345",
+        "win_rate": "0.000000000",
+        "trades": 26,
+        "rejected": 0,
+        "distinct_symbols": 1,
+        "fees_quote_units": "1437187",
+        "exposure": "0.761986742",
+        "per_symbol": [
+          {
+            "symbol": "CBBTC",
+            "pnl_quote_units": "-1559775",
+            "trades": 26,
+            "fees_quote_units": "1437187"
+          }
+        ],
+        "interval": {
+          "level": "0.900000000",
+          "method": "bootstrap-symbols",
+          "resamples": 1000,
+          "seed": "16351106162141557676",
+          "low_quote_units": "-1559775",
+          "high_quote_units": "-1559775"
+        },
+        "block_hours": 1,
+        "per_block": [
+          {
+            "block": 0,
+            "pnl_quote_units": "252280"
+          },
+          {
+            "block": 1,
+            "pnl_quote_units": "-1907253"
+          },
+          {
+            "block": 2,
+            "pnl_quote_units": "966655"
+          },
+          {
+            "block": 3,
+            "pnl_quote_units": "-871457"
+          }
+        ],
+        "cost_sensitivity": {
+          "fee_multiplier": 2,
+          "net_pnl_quote_units": "-2995043"
+        },
+        "constraints": {
+          "min_trades": 20,
+          "min_distinct_symbols": 0,
+          "max_drawdown": "0.250000000",
+          "trades_ok": true,
+          "symbols_ok": true,
+          "drawdown_ok": true,
+          "compliant": true
+        },
+        "contamination": {
+          "no_future_bars": true,
+          "final_window_first_bar_time": null,
+          "last_graded_receipt_at": null,
+          "window_after_receipts": null,
+          "dataset_sha256": "97d4d7780961f507a284efc3aa717cb9688014a39573993c65ce2d66d949534b"
+        }
+      },
+      "action_log_sha256": "9de70495ae6aa8c2b6aae88eeb517d5a078baf9c3dda478bd6513c499d9740c9",
+      "result_sha256": "fa59682f7c9b6ab1b3ae765d3d59c4a2a57d06dc1996750e2b04263f91185adf",
+      "deterministic_two_executions": true,
+      "exact_model_and_replies_match": true,
+      "harness_version": "harness@88a446c39bc485688b2959ef2800e9ce809e704df381bdc6220e3a8d715f701e node v22.23.4",
+      "notes": [
+        "node: the server's grader process runs node v26.13.1, this one node v22.23.4. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (node22: Node 22.23.4, python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+      ]
+    },
+    {
+      "start_bar": 1200,
+      "label": "grade-window-1200",
+      "dataset_sha256": "b888bf3e117a0ee195b3f66e25b1cdaf43d1f2b600cf47ac2a4c700fc81aa771",
+      "metrics": {
+        "net_pnl_quote_units": "5869016",
+        "return": "0.005869016",
+        "sharpe": "0.053388416",
+        "sortino": "0.093991507",
+        "max_drawdown": "0.005258269",
+        "win_rate": "1.000000000",
+        "trades": 26,
+        "rejected": 0,
+        "distinct_symbols": 1,
+        "fees_quote_units": "1440161",
+        "exposure": "0.756888990",
+        "per_symbol": [
+          {
+            "symbol": "CBBTC",
+            "pnl_quote_units": "5869016",
+            "trades": 26,
+            "fees_quote_units": "1440161"
+          }
+        ],
+        "interval": {
+          "level": "0.900000000",
+          "method": "bootstrap-symbols",
+          "resamples": 1000,
+          "seed": "14806137674300317604",
+          "low_quote_units": "5869016",
+          "high_quote_units": "5869016"
+        },
+        "block_hours": 1,
+        "per_block": [
+          {
+            "block": 0,
+            "pnl_quote_units": "1664731"
+          },
+          {
+            "block": 1,
+            "pnl_quote_units": "1623389"
+          },
+          {
+            "block": 2,
+            "pnl_quote_units": "2487635"
+          },
+          {
+            "block": 3,
+            "pnl_quote_units": "93261"
+          }
+        ],
+        "cost_sensitivity": {
+          "fee_multiplier": 2,
+          "net_pnl_quote_units": "4426859"
+        },
+        "constraints": {
+          "min_trades": 20,
+          "min_distinct_symbols": 0,
+          "max_drawdown": "0.250000000",
+          "trades_ok": true,
+          "symbols_ok": true,
+          "drawdown_ok": true,
+          "compliant": true
+        },
+        "contamination": {
+          "no_future_bars": true,
+          "final_window_first_bar_time": null,
+          "last_graded_receipt_at": null,
+          "window_after_receipts": null,
+          "dataset_sha256": "b888bf3e117a0ee195b3f66e25b1cdaf43d1f2b600cf47ac2a4c700fc81aa771"
+        }
+      },
+      "action_log_sha256": "4f379c96fcdbdc1b41c68728eafe14e188f3253dc9cac0135e1b1634c847b1b4",
+      "result_sha256": "bf716c83e95ab0a75d60f38edcf4c33355de500ada1d1eeaa9df5063cd4e561a",
+      "deterministic_two_executions": true,
+      "exact_model_and_replies_match": true,
+      "harness_version": "harness@88a446c39bc485688b2959ef2800e9ce809e704df381bdc6220e3a8d715f701e node v22.23.4",
+      "notes": [
+        "node: the server's grader process runs node v26.13.1, this one node v22.23.4. That is the grader's own Node, which harness_version names and so result_sha256 carries; it is not the entry's: on the server the entry runs in the competition's pinned image (node22: Node 22.23.4, python3.13: Python 3.13.17), as under --driver docker here, and under --driver process on this machine's node, so on its own this difference moves result_sha256, not what the entry runs on or scores"
+      ]
+    }
+  ],
+  "note": "Slice kits are development-only fixtures cut from published bars and samples. The original official kit and competition bundle remain unchanged. No final/race prices were used."
+}

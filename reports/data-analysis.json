@@ -1,0 +1,258 @@
+{
+  "window": {
+    "start_ms": 1796032800000,
+    "end_ms": 1796119200000,
+    "bars": 1440
+  },
+  "first_close_ms": 1796032860000,
+  "bars": 1440,
+  "gaps": 0,
+  "first_close_usdc": 59207.20314,
+  "last_close_usdc": 60925.69251,
+  "close_to_close_return_pct": 2.9025005047721875,
+  "price_max_drawdown": 0.033054878627971074,
+  "return_bps_quantiles": {
+    "0": -51.505206380597635,
+    "1": 52.36189357100463,
+    "0.1": -7.325469252384975,
+    "0.25": -3.1986155502272684,
+    "0.5": 0,
+    "0.75": 3.2237078181873713,
+    "0.9": 7.830206772403425,
+    "0.95": 11.929842297524473,
+    "0.99": 22.28794189820693
+  },
+  "absolute_return_bps_quantiles": {
+    "0": 0,
+    "1": 52.36189357100463,
+    "0.1": 0.02124589379759456,
+    "0.25": 1.0263460552994985,
+    "0.5": 3.213691562549137,
+    "0.75": 6.705560268979172,
+    "0.9": 11.249935137531697,
+    "0.95": 15.335004500707239,
+    "0.99": 24.421661526230487
+  },
+  "depth_usdc_quantiles": {
+    "0": 541774.890734,
+    "1": 1119321.165648,
+    "0.1": 610375.983671,
+    "0.25": 674508.151322,
+    "0.5": 754916.2936,
+    "0.75": 972716.961547,
+    "0.9": 1010921.254465,
+    "0.95": 1044084.746586,
+    "0.99": 1081557.88789
+  },
+  "ema9_deviation_bps_quantiles": {
+    "0": -60.69077409477153,
+    "1": 61.61176644621014,
+    "0.1": -10.810122906487196,
+    "0.25": -4.895945300937843,
+    "0.5": 0.4232522934777272,
+    "0.75": 5.670499397201212,
+    "0.9": 12.408981499130167,
+    "0.95": 17.72481408103488,
+    "0.99": 33.04975306404279
+  },
+  "hourly": [
+    {
+      "hour": 0,
+      "return_pct": 0.7468695809771386,
+      "rms_return_bps": 4.479460210169344
+    },
+    {
+      "hour": 1,
+      "return_pct": -0.5235402922475374,
+      "rms_return_bps": 3.6337897134958457
+    },
+    {
+      "hour": 2,
+      "return_pct": 0.506319282583001,
+      "rms_return_bps": 8.950458060571922
+    },
+    {
+      "hour": 3,
+      "return_pct": -0.7395515067699643,
+      "rms_return_bps": 6.465348597354163
+    },
+    {
+      "hour": 4,
+      "return_pct": 0.007668867287446979,
+      "rms_return_bps": 14.754892686464622
+    },
+    {
+      "hour": 5,
+      "return_pct": -0.2582035829646334,
+      "rms_return_bps": 10.324103424126116
+    },
+    {
+      "hour": 6,
+      "return_pct": 0.05904160530976199,
+      "rms_return_bps": 9.55950021886016
+    },
+    {
+      "hour": 7,
+      "return_pct": -0.01868966473809186,
+      "rms_return_bps": 8.166542901529182
+    },
+    {
+      "hour": 8,
+      "return_pct": -0.905269899083716,
+      "rms_return_bps": 5.898454575164553
+    },
+    {
+      "hour": 9,
+      "return_pct": -0.39170609466151474,
+      "rms_return_bps": 6.1233522807112
+    },
+    {
+      "hour": 10,
+      "return_pct": 0.35058909042982034,
+      "rms_return_bps": 6.388526000941202
+    },
+    {
+      "hour": 11,
+      "return_pct": 1.211945756646693,
+      "rms_return_bps": 5.484453179056194
+    },
+    {
+      "hour": 12,
+      "return_pct": 0.5451656330855537,
+      "rms_return_bps": 9.463639238156729
+    },
+    {
+      "hour": 13,
+      "return_pct": 0.5396347712585348,
+      "rms_return_bps": 6.764523312620058
+    },
+    {
+      "hour": 14,
+      "return_pct": -0.017002483036809846,
+      "rms_return_bps": 5.952228216400897
+    },
+    {
+      "hour": 15,
+      "return_pct": -0.003392284208358909,
+      "rms_return_bps": 4.542760947713628
+    },
+    {
+      "hour": 16,
+      "return_pct": 1.334333735088089,
+      "rms_return_bps": 12.907645570588103
+    },
+    {
+      "hour": 17,
+      "return_pct": 0.496789692470867,
+      "rms_return_bps": 5.884988142004953
+    },
+    {
+      "hour": 18,
+      "return_pct": 0.019884188833274585,
+      "rms_return_bps": 5.035797174575938
+    },
+    {
+      "hour": 19,
+      "return_pct": -0.10373944669967994,
+      "rms_return_bps": 4.5259773916700405
+    },
+    {
+      "hour": 20,
+      "return_pct": 0.2230363528134216,
+      "rms_return_bps": 4.1999130007612235
+    },
+    {
+      "hour": 21,
+      "return_pct": 0.270966727538835,
+      "rms_return_bps": 4.858306965853431
+    },
+    {
+      "hour": 22,
+      "return_pct": 0.302599147460314,
+      "rms_return_bps": 5.4039423014194625
+    },
+    {
+      "hour": 23,
+      "return_pct": 0.11713247632825219,
+      "rms_return_bps": 7.076331764647651
+    }
+  ],
+  "dips": [
+    {
+      "dip_threshold_bps": 2,
+      "observations": 452,
+      "delayed_six_bar_mean_return_bps": 0.11987504583943802
+    },
+    {
+      "dip_threshold_bps": 5,
+      "observations": 242,
+      "delayed_six_bar_mean_return_bps": -1.0182615460930842
+    },
+    {
+      "dip_threshold_bps": 8,
+      "observations": 118,
+      "delayed_six_bar_mean_return_bps": -0.6884789066255776
+    },
+    {
+      "dip_threshold_bps": 12,
+      "observations": 57,
+      "delayed_six_bar_mean_return_bps": 0.6502407302408024
+    },
+    {
+      "dip_threshold_bps": 20,
+      "observations": 16,
+      "delayed_six_bar_mean_return_bps": 3.525222581714158
+    }
+  ],
+  "flattest_all_start_bars": [
+    {
+      "start_bar": 1055,
+      "start_ms": 1796096100000,
+      "end_ms": 1796110500000,
+      "rms_return_bps": 4.5671674098668325,
+      "return_pct": 0.09471427142069277,
+      "range_pct": 0.7420781373711716
+    },
+    {
+      "start_bar": 1054,
+      "start_ms": 1796096040000,
+      "end_ms": 1796110440000,
+      "rms_return_bps": 4.57373405567753,
+      "return_pct": 0.13246070576609092,
+      "range_pct": 0.7420781373711716
+    },
+    {
+      "start_bar": 1053,
+      "start_ms": 1796095980000,
+      "end_ms": 1796110380000,
+      "rms_return_bps": 4.586982239079048,
+      "return_pct": 0.18638900474161613,
+      "range_pct": 0.7420781373711716
+    },
+    {
+      "start_bar": 1052,
+      "start_ms": 1796095920000,
+      "end_ms": 1796110320000,
+      "rms_return_bps": 4.597790320873654,
+      "return_pct": 0.15280085404281163,
+      "range_pct": 0.7420781373711716
+    },
+    {
+      "start_bar": 1051,
+      "start_ms": 1796095860000,
+      "end_ms": 1796110260000,
+      "rms_return_bps": 4.598089512998414,
+      "return_pct": 0.1446794003489904,
+      "range_pct": 0.7420781373711716
+    }
+  ],
+  "flattest_hour_aligned": {
+    "start_bar": 1080,
+    "start_ms": 1796097600000,
+    "end_ms": 1796112000000,
+    "rms_return_bps": 4.7034191395203955,
+    "return_pct": 0.2489183905687531,
+    "range_pct": 0.7420781373711716
+  },
+  "interpretation": "Single dips have little six-bar forward edge before costs. Race mode therefore combines retained long inventory with selective dip/mean trims and a small minimum-notional pace layer; it is not a guaranteed profitable pure round-trip scalper."
+}
